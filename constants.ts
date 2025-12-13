@@ -1,25 +1,4 @@
 import { Users, Lightbulb, Presentation, Handshake, Mic, ShoppingBag, Award, MessageCircle, MapPin, Calendar, Globe, Rocket, Heart, Briefcase, Zap } from 'lucide-react';
-import jayesh from "./components/images/speakers/jayesh.png";
-import sajjanar from "./components/images/speakers/sajjanar.png";
-import amer_ali_khan from "./components/images/speakers/amer_ali_khan.png";
-import sumaira_rasool_khan from "./components/images/speakers/sumaira_rasool_khan.png";
-import srinivas_rao from "./components/images/speakers/srinivas_rao.png";
-import ajit_rangnekar from "./components/images/speakers/ajit_rangnekar.png";
-import km_fasiuddin from "./components/images/speakers/km_fasiuddin.png";
-import fayaz from "./components/images/speakers/fayaz.png";
-import zakiuddin from "./components/images/speakers/zakiuddin.png";
-import dr_khizer_hussain from "./components/images/speakers/dr_khizer_hussain.png";
-import dr_amreen_md from "./components/images/speakers/dr_amreen_md.png";
-import sagil_tayebi from "./components/images/speakers/sagil_tayebi.png";
-import mohd_sami_uddin from "./components/images/speakers/mohd_sami_uddin.png";
-import vikas_katragadda from "./components/images/speakers/vikas_katragadda.png";
-import ayesha_rubina from "./components/images/speakers/ayesha_rubina.png";
-import habib_ali from "./components/images/speakers/habib_ali.png";
-import rumaan_mecci from "./components/images/speakers/rumaan_mecci.png";
-import kiran_maverick from "./components/images/speakers/kiran_maverick.png";
-import sadiya_sabera from "./components/images/speakers/sadiya_sabera.png";
-import ruhi_sultana from "./components/images/speakers/ruhi_sultana.png";
-
 
 export const BOOK_STALL_LINK = "https://forms.gle/sqQVeYccwVSjZmmV8";
 
@@ -146,26 +125,26 @@ export const SNEAK_PEEK = [
 ];
 
 export const SPEAKERS = [
-  { name: "Jayesh Ranjan", title: "Special Chief Secretary, Government of Telangana", image: jayesh },
-  { name: "V.C. Sajjanar", title: "Commissioner of the Hyderabad City Police", image: sajjanar },
-  { name: "Amer Ali Khan", title: "Editor-in-Chief - The Siasat Daily", image: amer_ali_khan },
-  { name: "Sumaira Rasool Khan", title: "Advocate & Director, Shadan Medical College", image: sumaira_rasool_khan },
-  { name: "Srinivas Rao Mahankali", title: "Former CEO - T-Hub", image: srinivas_rao },
-  { name: "Ajit Rangnekar", title: "Director General of RICH", image: ajit_rangnekar },
-  { name: "K.M. Fasihuddin", title: "Director, Global Professional Colleges", image: km_fasiuddin },
-  { name: "Mohammed Fayaz", title: "Founder, Triumphs of Talent", image: fayaz },
-  { name: "Mohammed Zakiuddin", title: "Regional Director - Sahulat Microfinance Society", image: zakiuddin },
-  { name: "Dr. Khizer Hussain Junaidy", title: "Founder - Caspian Healthcare", image: dr_khizer_hussain },
-  { name: "Dr. Amreen MD", title: "Consultant pediatrician with Caspian Healthcare", image: dr_amreen_md },
-  { name: "Mohammed Sahil Taiyebi", title: "Co-Founder - Bhai ki Chai", image: sagil_tayebi },
-  { name: "Mohd Sami Uddin", title: "Co-founded - Country Chicken Co.", image: mohd_sami_uddin },
-  { name: "Vikas Katragadda", title: "Co-founder and Operating Partner at NaandiVentures", image: vikas_katragadda },
-  { name: "Ayesha Rubina", title: "Chief executive officer - Center for Social Sciences", image: ayesha_rubina },
-  { name: "Habib Ali", title: "Founder-CEO, BeAble Health", image: habib_ali },
-  { name: "Rumaan Mecci", title: "Sahayata Trust", image: rumaan_mecci },
-  { name: "Kiran Maverick", title: "Founder - The August Fest", image: kiran_maverick },
-  { name: "Sadiya Sabera", title: "Chief Executive Officer at The Hacking School", image: sadiya_sabera },
-  { name: "Ruhi Sultana", title: "Founder - Urban Silayi", image: ruhi_sultana }
+  { name: "Jayesh Ranjan", title: "Special Chief Secretary, Government of Telangana", image: "jayesh.png" },
+  { name: "V.C. Sajjanar", title: "Commissioner of the Hyderabad City Police", image: "sajjanar.png" },
+  { name: "Amer Ali Khan", title: "Editor-in-Chief - The Siasat Daily", image: "amer_ali_khan.png" },
+  { name: "Sumaira Rasool Khan", title: "Advocate & Director, Shadan Medical College", image: "sumaira_rasool_khan.png" },
+  { name: "Srinivas Rao Mahankali", title: "Former CEO - T-Hub", image: "srinivas_rao.png" },
+  { name: "Ajit Rangnekar", title: "Director General of RICH", image: "ajit_rangnekar.png" },
+  { name: "K.M. Fasihuddin", title: "Director, Global Professional Colleges", image: "km_fasiuddin.png" },
+  { name: "Mohammed Fayaz", title: "Founder, Triumphs of Talent", image: "fayaz.png" },
+  { name: "Mohammed Zakiuddin", title: "Regional Director - Sahulat Microfinance Society", image: "zakiuddin.png" },
+  { name: "Dr. Khizer Hussain Junaidy", title: "Founder - Caspian Healthcare", image: "dr_khizer_hussain.png" },
+  { name: "Dr. Amreen MD", title: "Consultant pediatrician with Caspian Healthcare", image: "dr_amreen_md.png" },
+  { name: "Mohammed Sahil Taiyebi", title: "Co-Founder - Bhai ki Chai", image: "sagil_tayebi.png" },
+  { name: "Mohd Sami Uddin", title: "Co-founded - Country Chicken Co.", image: "mohd_sami_uddin.png" },
+  { name: "Vikas Katragadda", title: "Co-founder and Operating Partner at NaandiVentures", image: "vikas_katragadda.png" },
+  { name: "Ayesha Rubina", title: "Chief executive officer - Center for Social Sciences", image: "ayesha_rubina.png" },
+  { name: "Habib Ali", title: "Founder-CEO, BeAble Health", image: "habib_ali.png" },
+  { name: "Rumaan Mecci", title: "Sahayata Trust", image: "rumaan_mecci.png" },
+  { name: "Kiran Maverick", title: "Founder - The August Fest", image: "kiran_maverick.png" },
+  { name: "Sadiya Sabera", title: "Chief Executive Officer at The Hacking School", image: "sadiya_sabera.png" },
+  { name: "Ruhi Sultana", title: "Founder - Urban Silayi", image: "ruhi_sultana.png" }
 ];
 
 export const ZONES = [

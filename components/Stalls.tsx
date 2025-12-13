@@ -1,6 +1,7 @@
 import React from 'react';
 import { STALL_PRICING, BOOK_STALL_LINK } from '../constants';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
+import stallsImage from './images/stalls.JPG';
 
 const Stalls: React.FC = () => {
   return (
@@ -28,7 +29,7 @@ const Stalls: React.FC = () => {
           <div className="md:w-1/2">
             <div className="rounded-lg overflow-hidden border-4 border-white">
               <img 
-                src="./components/images/stalls.JPG" 
+                src={stallsImage} 
                 alt="Event Stalls" 
                 className="w-full h-auto object-cover"
               />

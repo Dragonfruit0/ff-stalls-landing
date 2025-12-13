@@ -2,6 +2,10 @@ import React from 'react';
 import { ZONES, ATTENDEE_DATA, SNEAK_PEEK, BOOK_STALL_LINK } from '../constants';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
 import { ArrowRight } from 'lucide-react';
+import zone1 from './images/zones/zone1.png';
+import zone2 from './images/zones/zone2.png';
+import zone3 from './images/zones/zone3.png';
+import zone4 from './images/zones/zone4.png';
 
 const Zones: React.FC = () => {
   return (
@@ -11,10 +15,10 @@ const Zones: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 mb-32">
         <div className="flex flex-col lg:flex-row gap-16 items-center">
           <div className="lg:w-1/2 grid grid-cols-2 gap-4">
-             <img src="./components/images/zones/zone1.png" className="rounded-2xl object-cover w-full h-48" alt="Zone 1" />
-             <img src="./components/images/zones/zone2.png" className="rounded-2xl object-cover w-full h-48" alt="Zone 2" />
-             <img src="./components/images/zones/zone3.png" className="rounded-2xl object-cover w-full h-48" alt="Zone 3" />
-             <img src="./components/images/zones/zone4.png" className="rounded-2xl object-cover w-full h-48" alt="Zone 4" />
+             <img src={zone1} className="rounded-2xl object-cover w-full h-48" alt="Zone 1" />
+             <img src={zone2} className="rounded-2xl object-cover w-full h-48" alt="Zone 2" />
+             <img src={zone3} className="rounded-2xl object-cover w-full h-48" alt="Zone 3" />
+             <img src={zone4} className="rounded-2xl object-cover w-full h-48" alt="Zone 4" />
           </div>
           <div className="lg:w-1/2">
             <h2 className="font-serif text-brand-yellow text-5xl mb-12">ZONES @Founders’ Fest</h2>

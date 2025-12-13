@@ -1,6 +1,8 @@
 import React from 'react';
 import { BOOK_STALL_LINK } from '../constants';
 import { ArrowRight } from 'lucide-react';
+import turn1 from './images/impact/turn1.png';
+import turn2 from './images/impact/turn2.png';
 
 const Impact: React.FC = () => {
   return (
@@ -55,12 +57,12 @@ const Impact: React.FC = () => {
       {/* Comparison Images */}
       <div className="grid md:grid-cols-2 h-64 md:h-96">
         <img 
-          src="./components/images/impact/turn1.png" 
+          src={turn1} 
           alt="Fest 2023 Crowd" 
           className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
         />
         <img 
-          src="./components/images/impact/turn2.png" 
+          src={turn2} 
           alt="Fest 2024 Crowd" 
           className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
         />
